@@ -1,4 +1,4 @@
-![](media/two.png)
+![](https://raw.githubusercontent.com/akshay2211/PixImagePicker/master/media/two.png)
 
 # Pix   (WhatsApp Style Image Picker)
 
@@ -12,8 +12,8 @@ Pix is a Whatsapp image picker replica. with this you can integrate a image pick
 [![](https://img.shields.io/badge/Awesome%20Android-PixImagePicker-green.svg?style=flat-square)](https://android.libhunt.com/piximagepicker-alternatives)
 ## Demo
 
-![](media/media.gif)
-![](media/one.png)
+![](https://raw.githubusercontent.com/akshay2211/PixImagePicker/master/media/media.gif)
+![](https://raw.githubusercontent.com/akshay2211/PixImagePicker/master/media/one.png)
 
 ## Usage
  
